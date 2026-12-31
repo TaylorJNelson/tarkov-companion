@@ -20,7 +20,7 @@ You don't need to install Python; Setup includes it.
 
 ## Install
 
-1. Download and run `Tarkov-Companion-Setup.exe`. Windows may say it's from an unknown publisher, because it isn't signed. Click **More info**, then **Run anyway**.
+1. Download and run `Tarkov-Companion-Setup.exe`. Windows may say it's from an unknown publisher, because it isn't signed. Click **More info**, then **Run anyway**. https://github.com/TaylorJNelson/tarkov-companion/blob/main/Tarkov-Companion-Setup.exe <img width="1860" height="907" alt="image" src="https://github.com/user-attachments/assets/91b62260-34b2-47d7-96ec-ab09d19cc565" />
 2. Setup asks for ffmpeg. If you want recording, follow the link it shows, download `ffmpeg-release-essentials.zip` (about 115 MB) and choose that file. You don't need to unzip it. Otherwise, continue without it.
 3. Leave the game data download ticked (about 75 MB).
 4. Start **Tarkov Companion** from the Start menu. It opens http://127.0.0.1:8420 in your browser. Keep the black window open while you use it.
