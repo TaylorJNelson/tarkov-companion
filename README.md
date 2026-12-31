@@ -47,6 +47,6 @@ Only your own PC can open the planner's page. Installing a newer version keeps y
 
 - **Your tasks, raids and flea sales** come from the game's log files, which it only reads. It never touches the game's memory, files, network traffic or input.
 - **Quests, items, prices, maps and pictures** are downloaded from [tarkov.dev](https://tarkov.dev). Quest data refreshes when you start the planner, if it's over a day old. Prices refresh about every 10 minutes while you're using a page that shows them.
-- **The list of tasks removed from the game** comes from the [Escape from Tarkov Wiki](https://escapefromtarkov.fandom.com/).
+- **The list of tasks removed from the game** and the Cultist Circle recipes come from the [Escape from Tarkov Wiki](https://escapefromtarkov.fandom.com/).
 - **MapGenie** is a website shown inside the planner, and loads only if you open it.
 - **GitHub** is only asked for the newest version number, so the planner can tell you when there's an update.
