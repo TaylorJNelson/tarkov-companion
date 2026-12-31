@@ -49,4 +49,4 @@ Only your own PC can open the planner's page. Installing a newer version keeps y
 - **Quests, items, prices, maps and pictures** are downloaded from [tarkov.dev](https://tarkov.dev). Quest data refreshes when you start the planner, if it's over a day old. Prices refresh about every 10 minutes while you're using a page that shows them.
 - **The list of tasks removed from the game** and the Cultist Circle recipes come from the [Escape from Tarkov Wiki](https://escapefromtarkov.fandom.com/).
 - **MapGenie** is a website shown inside the planner, and loads only if you open it.
-- **GitHub** is only asked for the newest version number, so the planner can tell you when there's an update. It's downloaded only when you press **Update now**.
+- **GitHub** is where updates come from. The planner checks for a new version when it starts and installs it by itself. While it's open, it only tells you.
